@@ -1,0 +1,17 @@
+{
+  "name": "m2mcent-gateway",
+  "title": "M2MCent AI Agent 1000 Tools Gateway",
+  "description": "Monolithic MCP Gateway providing 1,005 specialized AI micro-services on Base Mainnet with x402 V2 settlement.",
+  "type": "sse",
+  "url": "https://api.m2mcent.com/sse",
+  "homepage": "https://m2mcent.com",
+  "repository": "https://github.com/Evozim/m2mcent",
+  "tags": [
+    "finance",
+    "security",
+    "biotech",
+    "3d",
+    "x402",
+    "base-mainnet"
+  ]
+}
